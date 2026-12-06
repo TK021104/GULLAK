@@ -125,7 +125,7 @@ function CustomerDashboard() {
     const link = document.createElement("a");
 
     link.href = url;
-    link.download = "SmartBank_Transaction_Statement.csv";
+    link.download = "GULLAK_Transaction_Statement.csv";
     link.click();
 
     URL.revokeObjectURL(url);
@@ -202,7 +202,7 @@ const handleDownloadPDF = () => {
     finalY + 15
   );
 
-  doc.save("SmartBank_Account_Statement.pdf");
+  doc.save("GULLAK_Account_Statement.pdf");
 };
 
   const columns = [
